@@ -68,6 +68,8 @@ Returns a map where each wrong sentence will be a key and corresponding value wi
 
 ## Screenshot of API usage (created by POSTMAN app)
 
+[["images/check_article.png"]]
+
 # Checking correctness of a sentence
 
 ## URL
