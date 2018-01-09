@@ -110,4 +110,5 @@ Returns "Correct" or "Incorrect"
 
 ## Screenshot of API usage (created by POSTMAN app)
 
+[[images/check_sentence.png]]
 
