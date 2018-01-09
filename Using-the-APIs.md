@@ -1,4 +1,4 @@
-# Analyze a text passage
+# Check correctness of text passage
 
 ## URL
 
@@ -33,4 +33,39 @@ $http({
 
 ```
 
+## Response
+
+Returns a map where each wrong sentence will be a key and corresponding value will contain error type and possible suggestion for correct sentences
+
+```
+{
+   
+    " নইলে কি আর পরশু রাতে সেল্টা ভিগোর সঙ্গে ২-২ ড্রয়ের পর বলেন, ‘আমরা সবাই ক্ষুব্ধ, সবচেয়ে বেশি রেগে আছি আমি": {
+        "UntaggedWordList": [
+            "পরশু",
+            "২-২"
+        ],
+        "errorType": "Unknown parts of speech in text",
+        "correctness": "Incorrect",
+        "suggestionList": []
+    },
+    "একটি-দুটি ম্যাচে পয়েন্ট হারালে না হয় মেজাজ ঠিক রাখা যায়": {
+        "UntaggedWordList": [
+            "ম্যাচে"
+        ],
+        "errorType": "Unknown parts of speech in text",
+        "correctness": "Incorrect",
+        "suggestionList": []
+    },
+    " জিনেদিন জিদানও তাই মেজাজ হারালেন": {
+        "UntaggedWordList": [],
+        "errorType": "Wrong combination of parts of speech",
+        "correctness": "Incorrect",
+        "suggestionList": []
+    }
+}
+```
+
 ## Screenshot of API usage (created by POSTMAN app)
+
+# 
