@@ -14,7 +14,7 @@ Raw text data
 
 ## Sample Call
 
-`     $http({
+`$http({
 
       method: 'POST',
       url: 'http://192.168.18.156:8000/check_article/',
