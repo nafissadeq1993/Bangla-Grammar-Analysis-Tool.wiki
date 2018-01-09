@@ -10,7 +10,7 @@ POST
 
 ## Body of HTTP request
 
-Raw text data
+Raw unicode text
 
 ## Sample Call
 
@@ -68,4 +68,42 @@ Returns a map where each wrong sentence will be a key and corresponding value wi
 
 ## Screenshot of API usage (created by POSTMAN app)
 
-# 
+# Checking correctness of a sentence
+
+## URL
+http://192.168.18.156:8000/check_sentence/
+
+## Method
+
+POST
+
+## Body
+
+Raw unicode text
+
+## Sample Call
+
+```
+$http({
+
+      method: 'POST',
+      url: 'http://192.168.18.156:8000/check_article/',
+      data: "১৭ ম্যাচের ৮টিতেই পয়েন্ট হারানোর পর রিয়াল মাদ্রিদের মতো দলের কোচের পক্ষে মাথা ঠান্ডা রাখা একটু কঠিন"
+
+    }).then(function successCallback(response) {
+
+      //do stuff
+
+    }, function errorCallback(response) {
+
+      //do stuff
+
+    });
+
+```
+
+## Response
+
+Returns "Correct" or "Incorrect"
+
+## Screenshot of API usage (created by POSTMAN app)
