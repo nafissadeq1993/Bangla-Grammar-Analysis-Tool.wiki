@@ -14,7 +14,7 @@ Raw text data
 
 ## Sample Call
 
-`
+```
 $http({
 
       method: 'POST',
@@ -31,6 +31,6 @@ $http({
 
     });
 
-`
+```
 
 ## Screenshot of API usage (created by POSTMAN app)
