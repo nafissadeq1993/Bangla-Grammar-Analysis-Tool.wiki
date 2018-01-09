@@ -31,5 +31,3 @@ Raw text data
     });`
 
 ## Screenshot of API usage (created by POSTMAN app)
-
-
