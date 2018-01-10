@@ -195,6 +195,76 @@ Returns a list of suggestions for sentence if it is wrong
 
 ## Screenshot of API usage (created by POSTMAN app)
 
+# Add a sentence to POS tagged dataset
+## URL
+http://192.168.18.156:8000/add_tagged_sentence/
+
+## Method
+POST
+
+## Body of HTTP request
+Parts of speech tagged sentence as raw unicode text
+
+## Sample call
+```
+$http({
+
+      method: 'POST',
+      url: 'http://192.168.18.156:8000/add_tagged_sentence/',
+      data: "সে\PRO ভালো\JJ ছেলে\NC"
+
+    }).then(function successCallback(response) {
+
+      //do stuff
+
+    }, function errorCallback(response) {
+
+      //do stuff
+
+    });
+
+```
+
+## Response
+Returns success or failure message
+
+## Screenshot of API usage (created by POSTMAN app)
+
+# Add an untagged sentence to database
+## URL
+http://192.168.18.156:8000/add_untagged_sentence/
+
+## Method
+POST
+
+## Body of HTTP request
+Sentence as raw unicode text
+
+## Sample call
+```
+$http({
+
+      method: 'POST',
+      url: 'http://192.168.18.156:8000/add_untagged_sentence/',
+      data: "সে ভালো ছেলে"
+
+    }).then(function successCallback(response) {
+
+      //do stuff
+
+    }, function errorCallback(response) {
+
+      //do stuff
+
+    });
+
+```
+
+## Response
+Returns success or failure message
+
+## Screenshot of API usage (created by POSTMAN app)
+
 # Get list of wrong sentences in a passage
 
 ## URL
