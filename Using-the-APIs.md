@@ -265,6 +265,124 @@ Returns success or failure message
 
 ## Screenshot of API usage (created by POSTMAN app)
 
+# Add an untagged text passage to database
+## URL
+http://192.168.18.156:8000/add_untagged_article/
+
+## Method
+POST
+
+## Body of HTTP request
+Raw unicode text
+
+## Sample call
+```
+$http({
+
+      method: 'POST',
+      url: 'http://192.168.18.156:8000/add_untagged_article/',
+      data: "সে ভালো ছেলে । গরু ঘাস খায় । পাখি আকাশে উড়ে ।"
+
+    }).then(function successCallback(response) {
+
+      //do stuff
+
+    }, function errorCallback(response) {
+
+      //do stuff
+
+    });
+
+```
+
+## Response
+Returns success or failure message
+
+## Screenshot of API usage (created by POSTMAN app)
+
+# Counting frequency of a particular word in corpus
+## URL
+http://192.168.18.156:8000/get_word_frequency/
+
+## Method
+POST
+
+## Body of HTTP request
+Raw unicode text
+
+## Sample call
+```
+$http({
+
+      method: 'POST',
+      url: 'http://192.168.18.156:8000/get_word_frequency/',
+      data: "করে"
+
+    }).then(function successCallback(response) {
+
+      //do stuff
+
+    }, function errorCallback(response) {
+
+      //do stuff
+
+    });
+
+```
+
+## Response
+Returns the frequency of word in corpus
+
+```
+Word 'করে' found 311 times in the corpus
+```
+
+## Screenshot of API usage (created by POSTMAN app)
+
+# Counting POS frequency distribution of a particular word in corpus
+## URL
+http://192.168.18.156:8000/get_pos_frequency/
+
+## Method
+POST
+
+## Body of HTTP request
+Raw unicode text
+
+## Sample call
+```
+$http({
+
+      method: 'POST',
+      url: 'http://192.168.18.156:8000/get_pos_frequency/',
+      data: "করে"
+
+    }).then(function successCallback(response) {
+
+      //do stuff
+
+    }, function errorCallback(response) {
+
+      //do stuff
+
+    });
+
+```
+
+## Response
+Returns the POS frequency distribution of word in corpus
+
+```
+{
+    "MAIN VERB": 254,
+    "OTHER PARTICLES": 2,
+    "COMMON NOUN": 1,
+    "POSTPOSITION": 54
+}
+```
+
+## Screenshot of API usage (created by POSTMAN app)
+
 # Get list of wrong sentences in a passage
 
 ## URL
