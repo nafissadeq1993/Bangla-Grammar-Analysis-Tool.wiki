@@ -147,6 +147,17 @@ $http({
 ## Response
 Returns a list containing all wrong sentences in the text
 
+```
+[
+    "একটি-দুটি ম্যাচে পয়েন্ট হারালে না হয় মেজাজ ঠিক রাখা যায়",
+    " ১৭ ম্যাচের ৮টিতেই পয়েন্ট হারানোর পর রিয়াল মাদ্রিদের মতো দলের কোচের পক্ষে মাথা ঠান্ডা রাখা একটু কঠিন বৈকি",
+    " জিনেদিন জিদানও তাই মেজাজ হারালেন",
+    " নইলে কি আর পরশু রাতে সেল্টা ভিগোর সঙ্গে ২-২ ড্রয়ের পর বলেন, ‘আমরা সবাই ক্ষুব্ধ, সবচেয়ে বেশি রেগে আছি আমি",
+    "’ \n"
+]
+
+```
+
 ## Screenshot of API usage (created by POSTMAN app)
 
 # Get suggestions for a sentence if it is incorrect
