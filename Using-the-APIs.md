@@ -159,6 +159,7 @@ Returns a list containing all wrong sentences in the text
 ```
 
 ## Screenshot of API usage (created by POSTMAN app)
+[[images/wrong_sentence_list]]
 
 # Get suggestions for a sentence if it is incorrect
 
@@ -194,6 +195,7 @@ $http({
 Returns a list of suggestions for sentence if it is wrong
 
 ## Screenshot of API usage (created by POSTMAN app)
+[[images/sentence_suggestion]]
 
 # Add a sentence to POS tagged dataset
 ## URL
@@ -229,6 +231,7 @@ $http({
 Returns success or failure message
 
 ## Screenshot of API usage (created by POSTMAN app)
+[[images/add_tagged_sentence]]
 
 # Add an untagged sentence to database
 ## URL
@@ -264,6 +267,8 @@ $http({
 Returns success or failure message
 
 ## Screenshot of API usage (created by POSTMAN app)
+[[images/add_untagged_sentence]]
+
 
 # Add an untagged text passage to database
 ## URL
@@ -299,6 +304,7 @@ $http({
 Returns success or failure message
 
 ## Screenshot of API usage (created by POSTMAN app)
+[[images/add_untagged_article]]
 
 # Counting frequency of a particular word in corpus
 ## URL
@@ -338,6 +344,7 @@ Word 'করে' found 311 times in the corpus
 ```
 
 ## Screenshot of API usage (created by POSTMAN app)
+[[images/get_word_frequency.png]]
 
 # Counting POS frequency distribution of a particular word in corpus
 ## URL
@@ -382,13 +389,38 @@ Returns the POS frequency distribution of word in corpus
 ```
 
 ## Screenshot of API usage (created by POSTMAN app)
+[[images/get_pos_frequency.png]]
 
-# Get list of wrong sentences in a passage
+# Get next untagged sentence from database
 
 ## URL
+http://192.168.18.156:8000/get_untagged_sentence/
+
 ## Method
+GET
+
 ## Body of HTTP request
+N/A
+
 ## Sample call
+$http({
+
+      method: 'GET',
+      url: 'http://192.168.18.156:8000/get_untagged_sentence/'
+
+    }).then(function successCallback(response) {
+
+      //do stuff
+
+    }, function errorCallback(response) {
+
+      //do stuff
+
+    });
+
 ## Response
+Returns the next untagged sentence from database
+
 ## Screenshot of API usage (created by POSTMAN app)
 
+[[images/get_untagged_sentence.png]]
