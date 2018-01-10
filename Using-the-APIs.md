@@ -112,3 +112,84 @@ Returns "Correct" or "Incorrect"
 
 [[images/check_sentence.png]]
 
+# Get list of wrong sentences in a passage
+
+## URL
+http://192.168.18.156:8000/wrong_sentence_list/
+
+## Method
+POST
+
+## Body of HTTP request
+Raw unicode text
+
+## Sample call
+
+```
+$http({
+
+      method: 'POST',
+      url: 'http://192.168.18.156:8000/wrong_sentence_list/',
+      data: "১৭ ম্যাচের ৮টিতেই পয়েন্ট হারানোর পর রিয়াল মাদ্রিদের মতো দলের কোচের পক্ষে মাথা ঠান্ডা রাখা একটু কঠিন"
+
+    }).then(function successCallback(response) {
+
+      //do stuff
+
+    }, function errorCallback(response) {
+
+      //do stuff
+
+    });
+
+```
+
+## Response
+Returns a list containing all wrong sentences in the text
+
+## Screenshot of API usage (created by POSTMAN app)
+
+# Get suggestions for a sentence if it is incorrect
+
+## URL
+http://192.168.18.156:8000/sentence_suggestion/
+
+## Method
+POST
+
+## Body of HTTP request
+Raw unicode text
+
+## Sample call
+```
+$http({
+
+      method: 'POST',
+      url: 'http://192.168.18.156:8000/sentence_suggestion/',
+      data: "১৭ ম্যাচের ৮টিতেই পয়েন্ট হারানোর পর রিয়াল মাদ্রিদের মতো দলের কোচের পক্ষে মাথা ঠান্ডা রাখা একটু কঠিন"
+
+    }).then(function successCallback(response) {
+
+      //do stuff
+
+    }, function errorCallback(response) {
+
+      //do stuff
+
+    });
+
+```
+## Response
+Returns a list of suggestions for sentence if it is wrong
+
+## Screenshot of API usage (created by POSTMAN app)
+
+# Get list of wrong sentences in a passage
+
+## URL
+## Method
+## Body of HTTP request
+## Sample call
+## Response
+## Screenshot of API usage (created by POSTMAN app)
+
