@@ -159,7 +159,7 @@ Returns a list containing all wrong sentences in the text
 ```
 
 ## Screenshot of API usage (created by POSTMAN app)
-[[images/wrong_sentence_list]]
+[[images/wrong_sentence_list.png]]
 
 # Get suggestions for a sentence if it is incorrect
 
@@ -195,7 +195,7 @@ $http({
 Returns a list of suggestions for sentence if it is wrong
 
 ## Screenshot of API usage (created by POSTMAN app)
-[[images/sentence_suggestion]]
+[[images/sentence_suggestion.png]]
 
 # Add a sentence to POS tagged dataset
 ## URL
@@ -231,7 +231,7 @@ $http({
 Returns success or failure message
 
 ## Screenshot of API usage (created by POSTMAN app)
-[[images/add_tagged_sentence]]
+[[images/add_tagged_sentence.png]]
 
 # Add an untagged sentence to database
 ## URL
@@ -267,7 +267,7 @@ $http({
 Returns success or failure message
 
 ## Screenshot of API usage (created by POSTMAN app)
-[[images/add_untagged_sentence]]
+[[images/add_untagged_sentence.png]]
 
 
 # Add an untagged text passage to database
@@ -304,7 +304,7 @@ $http({
 Returns success or failure message
 
 ## Screenshot of API usage (created by POSTMAN app)
-[[images/add_untagged_article]]
+[[images/add_untagged_article.png]]
 
 # Counting frequency of a particular word in corpus
 ## URL
