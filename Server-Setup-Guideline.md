@@ -20,16 +20,16 @@ and
 `C:\Users\HP\AppData\Local\Programs\Python\Python35\Scripts\` for python and pip respectively.
 
 # Install Django 
- `pip3 install django==1.11.7`
+ `pip install django==1.11.7`
 
 # Install Django REST framework
- `pip3 install djangorestframework`
+ `pip install djangorestframework`
 
 # Install Django Cors Headers
-` pip3 install django-cors-headers`
+` pip install django-cors-headers`
 
 # Install windows unicode console
-`pip3 install win-unicode-console`
+`pip install win-unicode-console`
 
 # Install postman
 Install postman for testing rest API from [Postman Website](https://www.getpostman.com/apps)
@@ -39,6 +39,6 @@ Add server IP to the list of allowed hosts in settings.py ("\GrammarApp\restBack
 
 # Run server
 Go inside the "GrammarApp" directory and run
-`python3 manage.py runserver serverIP:serverPort`
+`python manage.py runserver serverIP:serverPort`
 
 
